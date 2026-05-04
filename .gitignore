@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+*.out
+test
+program3
+
+# macOS
+.DS_Store
+
+# Zip files
+*.zip
